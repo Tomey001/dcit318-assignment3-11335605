@@ -1,0 +1,14 @@
+C:\Users\Palo\Desktop\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.exe
+C:\Users\Palo\Desktop\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.deps.json
+C:\Users\Palo\Desktop\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.runtimeconfig.json
+C:\Users\Palo\Desktop\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.dll
+C:\Users\Palo\Desktop\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfoInputs.cache
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfo.cs
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.csproj.CoreCompileInputs.cache
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.dll
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\refint\HealthcareSystem.dll
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.genruntimeconfig.cache
+C:\Users\Palo\Desktop\HealthcareSystem\obj\Debug\net9.0\ref\HealthcareSystem.dll
