@@ -1,0 +1,14 @@
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.AssemblyInfoInputs.cache
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.AssemblyInfo.cs
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\Palo\Desktop\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.exe
+C:\Users\Palo\Desktop\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.deps.json
+C:\Users\Palo\Desktop\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.runtimeconfig.json
+C:\Users\Palo\Desktop\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.dll
+C:\Users\Palo\Desktop\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.pdb
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.dll
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\refint\WarehouseInventorySystem.dll
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.pdb
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.genruntimeconfig.cache
+C:\Users\Palo\Desktop\WarehouseInventorySystem\obj\Debug\net9.0\ref\WarehouseInventorySystem.dll
