@@ -1,0 +1,14 @@
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfoInputs.cache
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfo.cs
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Palo\Desktop\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.exe
+C:\Users\Palo\Desktop\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.deps.json
+C:\Users\Palo\Desktop\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.runtimeconfig.json
+C:\Users\Palo\Desktop\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\Palo\Desktop\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\refint\SchoolGradingSystem.dll
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.genruntimeconfig.cache
+C:\Users\Palo\Desktop\SchoolGradingSystem\obj\Debug\net9.0\ref\SchoolGradingSystem.dll

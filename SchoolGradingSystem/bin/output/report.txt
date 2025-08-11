@@ -1,0 +1,5 @@
+Charles Kyeremeh (ID: 101): Score = 84, Grade = A
+Calvin Nunana (ID: 102): Score = 78, Grade = B
+Shango Deluffy (ID: 103): Score = 59, Grade = D
+Walker Amoah (ID: 104): Score = 47, Grade = F
+Adzivor Bernard (ID: 107): Score = 100, Grade = A
